@@ -22,7 +22,7 @@ Postpartum care operations platform, internal AI agents and business systems
 
 ### Imirae Incheon — Full-Stack Developer · Contract
 
-**Mar 2024 – Present**
+**Mar 2024 – Dec 2025**
 
 - Operations improvement: Integrated client, caregiver, scheduling and electronic-document management, reducing processing time per case by 67% and doubling monthly processing capacity.
 - Electronic contracts and data synchronization: Integrated the eFormSign API for contract issuance, signatures and webhook status updates. Used database transactions and duplicate-event protection to keep external document states consistent with internal client data.
